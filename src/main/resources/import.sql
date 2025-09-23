@@ -1,6 +1,7 @@
--- This file allow to write SQL commands that will be emitted in test and dev.
--- The commands are commented as their support depends of the database
--- insert into myentity (id, field) values(1, 'field-1');
--- insert into myentity (id, field) values(2, 'field-2');
--- insert into myentity (id, field) values(3, 'field-3');
--- alter sequence myentity_seq restart with 4;
+-- Dados iniciais para produtos de empréstimo
+
+INSERT INTO ProdutoEmprestimo (id, nome, taxaJurosAnual, prazoMaximoMeses) VALUES (100, 'Empréstimo Pessoal', 18.0, 24);
+INSERT INTO ProdutoEmprestimo (id, nome, taxaJurosAnual, prazoMaximoMeses) VALUES (101, 'Empréstimo Consignado', 12.0, 36);
+INSERT INTO ProdutoEmprestimo (id, nome, taxaJurosAnual, prazoMaximoMeses) VALUES (102, 'Empréstimo Imobiliário', 8.5, 240);
+INSERT INTO ProdutoEmprestimo (id, nome, taxaJurosAnual, prazoMaximoMeses) VALUES (103, 'Empréstimo Veicular', 15.0, 60);
+INSERT INTO ProdutoEmprestimo (id, nome, taxaJurosAnual, prazoMaximoMeses) VALUES (104, 'Empréstimo Empresarial', 20.0, 48);
